@@ -1,0 +1,65 @@
+GunPoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_13_46_08  
+TSLANet_GunPoint.mat_l_2  
+acc:{'test': 0.9666666388511658, 'val': 1.0}, mf1:{'test': 0.9656237959861755, 'val': 1.0}
+
+ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_14_53_39  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9300291538238525, 'val': 1.0}, mf1:{'test': 0.9237229824066162, 'val': 1.0}
+
+MC1_Gunpoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_04_12  
+TSLANet_Gunpoint.mat_l_2  
+acc:{'test': 0.9800000190734863, 'val': 1.0}, mf1:{'test': 0.9797047972679138, 'val': 1.0}
+train_time_sec:7.535400
+
+MC2_Gunpoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_04_19  
+TSLANet_Gunpoint.mat_l_2  
+acc:{'test': 0.9933333396911621, 'val': 1.0}, mf1:{'test': 0.9933071732521057, 'val': 1.0}
+train_time_sec:6.407257
+
+MC3_Gunpoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_04_26  
+TSLANet_Gunpoint.mat_l_2  
+acc:{'test': 0.9666666388511658, 'val': 1.0}, mf1:{'test': 0.966371476650238, 'val': 1.0}
+train_time_sec:5.898459
+
+MC4_Gunpoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_04_32  
+TSLANet_Gunpoint.mat_l_2  
+acc:{'test': 0.8999999761581421, 'val': 1.0}, mf1:{'test': 0.8969173431396484, 'val': 1.0}
+train_time_sec:6.011353
+
+MC5_Gunpoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_04_38  
+TSLANet_Gunpoint.mat_l_2  
+acc:{'test': 0.9800000190734863, 'val': 1.0}, mf1:{'test': 0.9799215793609619, 'val': 1.0}
+train_time_sec:5.824819
+
+MC6_Gunpoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_04_44  
+TSLANet_Gunpoint.mat_l_2  
+acc:{'test': 0.9599999785423279, 'val': 1.0}, mf1:{'test': 0.9599477052688599, 'val': 1.0}
+train_time_sec:5.816265
+
+MC7_Gunpoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_04_49  
+TSLANet_Gunpoint.mat_l_2  
+acc:{'test': 0.9866666793823242, 'val': 1.0}, mf1:{'test': 0.9866666793823242, 'val': 1.0}
+train_time_sec:6.118682
+
+MC8_Gunpoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_04_56  
+TSLANet_Gunpoint.mat_l_2  
+acc:{'test': 0.9733333587646484, 'val': 1.0}, mf1:{'test': 0.9732287526130676, 'val': 1.0}
+train_time_sec:6.612897
+
+MC9_Gunpoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_05_02  
+TSLANet_Gunpoint.mat_l_2  
+acc:{'test': 0.9800000190734863, 'val': 1.0}, mf1:{'test': 0.9799215793609619, 'val': 1.0}
+train_time_sec:6.050457
+
+MC10_Gunpoint.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_05_08  
+TSLANet_Gunpoint.mat_l_2  
+acc:{'test': 0.9800000190734863, 'val': 1.0}, mf1:{'test': 0.9797621369361877, 'val': 1.0}
+train_time_sec:6.194512
+
+===== Monte Carlo 10 runs summary =====
+Test ACC mean=0.970000, std=0.024989
+Val  ACC mean=1.000000, std=0.000000
+Test F1  mean=0.969575, std=0.025829
+Val  F1  mean=1.000000, std=0.000000
+Train time (s) mean=6.247010, std=0.491749
+

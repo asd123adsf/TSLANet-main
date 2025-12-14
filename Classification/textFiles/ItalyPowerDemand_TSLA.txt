@@ -1,0 +1,160 @@
+MC1_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_21_03  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9319728016853333, 'val': 1.0}, mf1:{'test': 0.9275475144386292, 'val': 1.0}
+
+MC2_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_21_11  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9115646481513977, 'val': 1.0}, mf1:{'test': 0.9012991786003113, 'val': 1.0}
+
+MC3_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_21_18  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9407191276550293, 'val': 0.9230769872665405}, mf1:{'test': 0.9369874000549316, 'val': 0.9212121367454529}
+
+MC4_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_21_25  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.943634569644928, 'val': 1.0}, mf1:{'test': 0.9407914876937866, 'val': 1.0}
+
+MC5_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_21_31  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.933916449546814, 'val': 0.9230769872665405}, mf1:{'test': 0.9298126101493835, 'val': 0.9230769276618958}
+
+MC6_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_21_38  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9378036856651306, 'val': 1.0}, mf1:{'test': 0.9336175322532654, 'val': 1.0}
+
+MC7_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_21_44  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9300291538238525, 'val': 0.9230769872665405}, mf1:{'test': 0.9259881377220154, 'val': 0.915032684803009}
+
+MC8_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_21_51  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9378036856651306, 'val': 1.0}, mf1:{'test': 0.9336665272712708, 'val': 1.0}
+
+MC9_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_21_57  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9378036856651306, 'val': 1.0}, mf1:{'test': 0.9338138103485107, 'val': 1.0}
+
+MC10_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_22_04  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9251700639724731, 'val': 0.9230769872665405}, mf1:{'test': 0.9189561605453491, 'val': 0.915032684803009}
+
+===== Monte Carlo 10 runs summary =====
+Test ACC mean=0.933042, std=0.008794
+Val  ACC mean=0.969231, std=0.037684
+Test F1  mean=0.928248, std=0.010694
+Val  F1  mean=0.967435, std=0.039949
+
+MC1_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_26_36  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9319728016853333, 'val': 1.0}, mf1:{'test': 0.9275475144386292, 'val': 1.0}
+train_time_sec:7.844140
+
+MC2_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_26_44  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9115646481513977, 'val': 1.0}, mf1:{'test': 0.9012991786003113, 'val': 1.0}
+train_time_sec:6.632483
+
+MC3_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_26_50  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9407191276550293, 'val': 0.9230769872665405}, mf1:{'test': 0.9369874000549316, 'val': 0.9212121367454529}
+train_time_sec:6.583205
+
+MC4_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_26_57  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.943634569644928, 'val': 1.0}, mf1:{'test': 0.9407914876937866, 'val': 1.0}
+train_time_sec:6.813262
+
+MC5_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_27_04  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.933916449546814, 'val': 0.9230769872665405}, mf1:{'test': 0.9298126101493835, 'val': 0.9230769276618958}
+train_time_sec:6.900323
+
+MC6_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_27_11  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9378036856651306, 'val': 1.0}, mf1:{'test': 0.9336175322532654, 'val': 1.0}
+train_time_sec:6.841955
+
+MC7_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_27_17  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9300291538238525, 'val': 0.9230769872665405}, mf1:{'test': 0.9259881377220154, 'val': 0.915032684803009}
+train_time_sec:6.725724
+
+MC8_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_27_24  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9378036856651306, 'val': 1.0}, mf1:{'test': 0.9336665272712708, 'val': 1.0}
+train_time_sec:7.387868
+
+MC9_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_27_32  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9378036856651306, 'val': 1.0}, mf1:{'test': 0.9338138103485107, 'val': 1.0}
+train_time_sec:6.915045
+
+MC10_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_15_27_38  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9251700639724731, 'val': 0.9230769872665405}, mf1:{'test': 0.9189561605453491, 'val': 0.915032684803009}
+train_time_sec:6.468824
+
+===== Monte Carlo 10 runs summary =====
+Test ACC mean=0.933042, std=0.008794
+Val  ACC mean=0.969231, std=0.037684
+Test F1  mean=0.928248, std=0.010694
+Val  F1  mean=0.967435, std=0.039949
+Train time (s) mean=6.911283, std=0.390829
+
+MC1_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_56_45  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9319728016853333, 'val': 1.0}, mf1:{'test': 0.9275475144386292, 'val': 1.0}
+train_time_sec:10.588849
+
+MC2_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_56_55  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9115646481513977, 'val': 1.0}, mf1:{'test': 0.9012991786003113, 'val': 1.0}
+train_time_sec:7.122772
+
+MC3_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_57_02  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9407191276550293, 'val': 0.9230769872665405}, mf1:{'test': 0.9369874000549316, 'val': 0.9212121367454529}
+train_time_sec:7.897018
+
+MC4_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_57_10  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.943634569644928, 'val': 1.0}, mf1:{'test': 0.9407914876937866, 'val': 1.0}
+train_time_sec:7.398920
+
+MC5_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_57_18  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.933916449546814, 'val': 0.9230769872665405}, mf1:{'test': 0.9298126101493835, 'val': 0.9230769276618958}
+train_time_sec:7.810493
+
+MC6_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_57_25  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9378036856651306, 'val': 1.0}, mf1:{'test': 0.9336175322532654, 'val': 1.0}
+train_time_sec:7.508261
+
+MC7_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_57_33  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9300291538238525, 'val': 0.9230769872665405}, mf1:{'test': 0.9259881377220154, 'val': 0.915032684803009}
+train_time_sec:7.931630
+
+MC8_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_57_41  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9378036856651306, 'val': 1.0}, mf1:{'test': 0.9336665272712708, 'val': 1.0}
+train_time_sec:7.285925
+
+MC9_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_57_48  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9378036856651306, 'val': 1.0}, mf1:{'test': 0.9338138103485107, 'val': 1.0}
+train_time_sec:8.000536
+
+MC10_ItalyPowerDemand.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_57_56  
+TSLANet_ItalyPowerDemand.mat_l_2  
+acc:{'test': 0.9251700639724731, 'val': 0.9230769872665405}, mf1:{'test': 0.9189561605453491, 'val': 0.915032684803009}
+train_time_sec:7.420063
+
+===== Monte Carlo 10 runs summary =====
+Test ACC mean=0.933042, std=0.008794
+Val  ACC mean=0.969231, std=0.037684
+Test F1  mean=0.928248, std=0.010694
+Val  F1  mean=0.967435, std=0.039949
+Train time (s) mean=7.896447, std=0.941539
+

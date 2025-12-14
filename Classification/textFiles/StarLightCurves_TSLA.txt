@@ -1,0 +1,57 @@
+MC1_StarLightCurves.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_11_40  
+TSLANet_StarLightCurves.mat_l_2  
+acc:{'test': 0.9680670499801636, 'val': 0.9850000143051147}, mf1:{'test': 0.9438192844390869, 'val': 0.9795016646385193}
+train_time_sec:82.644410
+
+MC2_StarLightCurves.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_13_03  
+TSLANet_StarLightCurves.mat_l_2  
+acc:{'test': 0.9666100144386292, 'val': 0.9950000047683716}, mf1:{'test': 0.9416258335113525, 'val': 0.9930980205535889}
+train_time_sec:75.568139
+
+MC3_StarLightCurves.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_14_19  
+TSLANet_StarLightCurves.mat_l_2  
+acc:{'test': 0.9687955379486084, 'val': 0.9900000095367432}, mf1:{'test': 0.9412845969200134, 'val': 0.9902106523513794}
+train_time_sec:69.333111
+
+MC4_StarLightCurves.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_15_29  
+TSLANet_StarLightCurves.mat_l_2  
+acc:{'test': 0.9683098793029785, 'val': 0.9649999737739563}, mf1:{'test': 0.9409674406051636, 'val': 0.9355407953262329}
+train_time_sec:74.493477
+
+MC5_StarLightCurves.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_16_43  
+TSLANet_StarLightCurves.mat_l_2  
+acc:{'test': 0.9692811965942383, 'val': 0.9800000190734863}, mf1:{'test': 0.9436793327331543, 'val': 0.9327923059463501}
+train_time_sec:75.413124
+
+MC6_StarLightCurves.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_17_59  
+TSLANet_StarLightCurves.mat_l_2  
+acc:{'test': 0.9740164875984192, 'val': 0.9700000286102295}, mf1:{'test': 0.9529082775115967, 'val': 0.9601976275444031}
+train_time_sec:74.849341
+
+MC7_StarLightCurves.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_19_14  
+TSLANet_StarLightCurves.mat_l_2  
+acc:{'test': 0.9621175527572632, 'val': 0.9750000238418579}, mf1:{'test': 0.9343975782394409, 'val': 0.9297189116477966}
+train_time_sec:75.542068
+
+MC8_StarLightCurves.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_20_30  
+TSLANet_StarLightCurves.mat_l_2  
+acc:{'test': 0.9708596467971802, 'val': 0.9750000238418579}, mf1:{'test': 0.9479640126228333, 'val': 0.971829354763031}
+train_time_sec:75.632234
+
+MC9_StarLightCurves.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_21_46  
+TSLANet_StarLightCurves.mat_l_2  
+acc:{'test': 0.9683098793029785, 'val': 0.9649999737739563}, mf1:{'test': 0.943313717842102, 'val': 0.9086692333221436}
+train_time_sec:75.837039
+
+MC10_StarLightCurves.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_23_02  
+TSLANet_StarLightCurves.mat_l_2  
+acc:{'test': 0.9690383672714233, 'val': 0.9599999785423279}, mf1:{'test': 0.9430389404296875, 'val': 0.9392516613006592}
+train_time_sec:75.201647
+
+===== Monte Carlo 10 runs summary =====
+Test ACC mean=0.968541, std=0.002855
+Val  ACC mean=0.976000, std=0.010909
+Test F1  mean=0.943300, std=0.004540
+Val  F1  mean=0.954081, std=0.027384
+Train time (s) mean=75.451459, std=3.011977
+

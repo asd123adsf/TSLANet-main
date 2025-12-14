@@ -1,0 +1,57 @@
+MC1_Wafer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_36_06  
+TSLANet_Wafer.mat_l_2  
+acc:{'test': 0.992861807346344, 'val': 1.0}, mf1:{'test': 0.9795834422111511, 'val': 1.0}
+train_time_sec:71.438640
+
+MC2_Wafer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_37_17  
+TSLANet_Wafer.mat_l_2  
+acc:{'test': 0.9925373196601868, 'val': 1.0}, mf1:{'test': 0.9786707162857056, 'val': 1.0}
+train_time_sec:69.740997
+
+MC3_Wafer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_38_27  
+TSLANet_Wafer.mat_l_2  
+acc:{'test': 0.9949707984924316, 'val': 1.0}, mf1:{'test': 0.986063539981842, 'val': 1.0}
+train_time_sec:69.821725
+
+MC4_Wafer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_39_37  
+TSLANet_Wafer.mat_l_2  
+acc:{'test': 0.9923750758171082, 'val': 1.0}, mf1:{'test': 0.9764918684959412, 'val': 1.0}
+train_time_sec:69.793865
+
+MC5_Wafer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_40_47  
+TSLANet_Wafer.mat_l_2  
+acc:{'test': 0.992861807346344, 'val': 0.9950000047683716}, mf1:{'test': 0.979439377784729, 'val': 0.9852873086929321}
+train_time_sec:69.263354
+
+MC6_Wafer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_41_56  
+TSLANet_Wafer.mat_l_2  
+acc:{'test': 0.994321882724762, 'val': 1.0}, mf1:{'test': 0.9836692810058594, 'val': 1.0}
+train_time_sec:68.790920
+
+MC7_Wafer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_43_05  
+TSLANet_Wafer.mat_l_2  
+acc:{'test': 0.9925373196601868, 'val': 1.0}, mf1:{'test': 0.9789952039718628, 'val': 1.0}
+train_time_sec:69.520654
+
+MC8_Wafer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_44_15  
+TSLANet_Wafer.mat_l_2  
+acc:{'test': 0.9925373196601868, 'val': 0.9950000047683716}, mf1:{'test': 0.9801551103591919, 'val': 0.958709716796875}
+train_time_sec:69.504521
+
+MC9_Wafer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_45_24  
+TSLANet_Wafer.mat_l_2  
+acc:{'test': 0.9925373196601868, 'val': 1.0}, mf1:{'test': 0.9800272583961487, 'val': 1.0}
+train_time_sec:70.478096
+
+MC10_Wafer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_46_35  
+TSLANet_Wafer.mat_l_2  
+acc:{'test': 0.9914016723632812, 'val': 0.9900000095367432}, mf1:{'test': 0.9768523573875427, 'val': 0.9492282271385193}
+train_time_sec:74.429499
+
+===== Monte Carlo 10 runs summary =====
+Test ACC mean=0.992894, std=0.000967
+Val  ACC mean=0.998000, std=0.003317
+Test F1  mean=0.979995, std=0.002752
+Val  F1  mean=0.989323, std=0.018328
+Train time (s) mean=70.278227, std=1.541615
+

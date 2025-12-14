@@ -1,0 +1,97 @@
+MC1_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_07_48  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9435555338859558, 'val': 0.8899999856948853}, mf1:{'test': 0.8078111410140991, 'val': 0.5624114871025085}
+train_time_sec:38.586134
+
+MC2_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_08_27  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9391111135482788, 'val': 0.9300000071525574}, mf1:{'test': 0.8135064840316772, 'val': 0.6317384839057922}
+train_time_sec:37.059975
+
+MC3_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_09_04  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9268888831138611, 'val': 0.9200000166893005}, mf1:{'test': 0.7634595632553101, 'val': 0.7295637726783752}
+train_time_sec:37.079014
+
+MC4_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_09_41  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9415555596351624, 'val': 0.9399999976158142}, mf1:{'test': 0.8137629628181458, 'val': 0.7532026171684265}
+train_time_sec:37.638630
+
+MC1_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_54_15  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9435555338859558, 'val': 0.8899999856948853}, mf1:{'test': 0.8078111410140991, 'val': 0.5624114871025085}
+train_time_sec:39.465909
+
+MC2_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_54_55  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9391111135482788, 'val': 0.9300000071525574}, mf1:{'test': 0.8135064840316772, 'val': 0.6317384839057922}
+train_time_sec:37.882627
+
+MC3_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_55_33  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9268888831138611, 'val': 0.9200000166893005}, mf1:{'test': 0.7634595632553101, 'val': 0.7295637726783752}
+train_time_sec:37.181723
+
+MC4_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_10_56_10  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9415555596351624, 'val': 0.9399999976158142}, mf1:{'test': 0.8137629628181458, 'val': 0.7532026171684265}
+train_time_sec:37.887726
+
+MC1_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_25_14  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9435555338859558, 'val': 0.8899999856948853}, mf1:{'test': 0.8078111410140991, 'val': 0.5624114871025085}
+train_time_sec:39.057703
+
+MC2_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_25_53  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9391111135482788, 'val': 0.9300000071525574}, mf1:{'test': 0.8135064840316772, 'val': 0.6317384839057922}
+train_time_sec:37.373033
+
+MC3_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_26_30  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9268888831138611, 'val': 0.9200000166893005}, mf1:{'test': 0.7634595632553101, 'val': 0.7295637726783752}
+train_time_sec:37.570275
+
+MC4_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_27_08  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9415555596351624, 'val': 0.9399999976158142}, mf1:{'test': 0.8137629628181458, 'val': 0.7532026171684265}
+train_time_sec:37.956338
+
+MC5_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_27_46  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.940666675567627, 'val': 0.9300000071525574}, mf1:{'test': 0.8111445903778076, 'val': 0.6926942467689514}
+train_time_sec:37.357683
+
+MC6_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_28_23  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9437777996063232, 'val': 0.9599999785423279}, mf1:{'test': 0.8209051489830017, 'val': 0.806321918964386}
+train_time_sec:38.079897
+
+MC7_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_29_01  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9364444613456726, 'val': 0.949999988079071}, mf1:{'test': 0.8116686940193176, 'val': 0.7863233089447021}
+train_time_sec:39.232428
+
+MC8_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_29_41  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9411110877990723, 'val': 0.9599999785423279}, mf1:{'test': 0.8076100945472717, 'val': 0.8834667801856995}
+train_time_sec:40.593654
+
+MC9_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_30_21  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9437777996063232, 'val': 0.9300000071525574}, mf1:{'test': 0.8156605958938599, 'val': 0.7509580254554749}
+train_time_sec:40.864370
+
+MC10_ECG5000.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_11_31_02  
+TSLANet_ECG5000.mat_l_2  
+acc:{'test': 0.9395555257797241, 'val': 0.9399999976158142}, mf1:{'test': 0.8175959587097168, 'val': 0.749875009059906}
+train_time_sec:40.025815
+
+===== Monte Carlo 10 runs summary =====
+Test ACC mean=0.939644, std=0.004791
+Val  ACC mean=0.935000, std=0.019621
+Test F1  mean=0.808313, std=0.015451
+Val  F1  mean=0.734656, std=0.085345
+Train time (s) mean=38.811120, std=1.268569
+

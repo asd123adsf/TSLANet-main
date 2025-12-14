@@ -1,0 +1,57 @@
+MC1_UCI_HAR_2D_asContainer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_26_08  
+TSLANet_UCI_HAR_2D_asContainer.mat_l_2  
+acc:{'test': 0.9429928660392761, 'val': 0.9952380657196045}, mf1:{'test': 0.9024899005889893, 'val': 0.9944090247154236}
+train_time_sec:517.944257
+
+MC2_UCI_HAR_2D_asContainer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_34_47  
+TSLANet_UCI_HAR_2D_asContainer.mat_l_2  
+acc:{'test': 0.9433321952819824, 'val': 0.9877551198005676}, mf1:{'test': 0.8993741869926453, 'val': 0.986275315284729}
+train_time_sec:576.263730
+
+MC3_UCI_HAR_2D_asContainer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_44_24  
+TSLANet_UCI_HAR_2D_asContainer.mat_l_2  
+acc:{'test': 0.9402782320976257, 'val': 0.9877551198005676}, mf1:{'test': 0.8951374888420105, 'val': 0.9868327379226685}
+train_time_sec:567.022887
+
+MC4_UCI_HAR_2D_asContainer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_08_53_51  
+TSLANet_UCI_HAR_2D_asContainer.mat_l_2  
+acc:{'test': 0.9487614631652832, 'val': 0.9918367266654968}, mf1:{'test': 0.9146256446838379, 'val': 0.9912667274475098}
+train_time_sec:574.219052
+
+MC5_UCI_HAR_2D_asContainer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_09_03_26  
+TSLANet_UCI_HAR_2D_asContainer.mat_l_2  
+acc:{'test': 0.9518154263496399, 'val': 0.9952380657196045}, mf1:{'test': 0.9115167260169983, 'val': 0.9913427233695984}
+train_time_sec:540.408684
+
+MC6_UCI_HAR_2D_asContainer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_09_12_27  
+TSLANet_UCI_HAR_2D_asContainer.mat_l_2  
+acc:{'test': 0.9368849396705627, 'val': 0.9891156554222107}, mf1:{'test': 0.8933060765266418, 'val': 0.9842104315757751}
+train_time_sec:554.665648
+
+MC7_UCI_HAR_2D_asContainer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_09_21_42  
+TSLANet_UCI_HAR_2D_asContainer.mat_l_2  
+acc:{'test': 0.9477434754371643, 'val': 0.9952380657196045}, mf1:{'test': 0.9055169820785522, 'val': 0.9927873611450195}
+train_time_sec:580.540442
+
+MC8_UCI_HAR_2D_asContainer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_09_31_23  
+TSLANet_UCI_HAR_2D_asContainer.mat_l_2  
+acc:{'test': 0.9416355490684509, 'val': 0.9870748519897461}, mf1:{'test': 0.9006202816963196, 'val': 0.9805580973625183}
+train_time_sec:579.895975
+
+MC9_UCI_HAR_2D_asContainer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_09_41_03  
+TSLANet_UCI_HAR_2D_asContainer.mat_l_2  
+acc:{'test': 0.9457074999809265, 'val': 0.9911564588546753}, mf1:{'test': 0.8954001069068909, 'val': 0.9908027648925781}
+train_time_sec:578.970275
+
+MC10_UCI_HAR_2D_asContainer.mat_dim128_depth2___ASB_True__AF_True__ICB_True__preTr_True_09_50_42  
+TSLANet_UCI_HAR_2D_asContainer.mat_l_2  
+acc:{'test': 0.9470648169517517, 'val': 0.9870748519897461}, mf1:{'test': 0.9043686985969543, 'val': 0.9865103960037231}
+train_time_sec:578.391000
+
+===== Monte Carlo 10 runs summary =====
+Test ACC mean=0.944622, std=0.004216
+Val  ACC mean=0.990748, std=0.003308
+Test F1  mean=0.902236, std=0.006653
+Val  F1  mean=0.988500, std=0.004093
+Train time (s) mean=564.832195, std=19.948259
+
